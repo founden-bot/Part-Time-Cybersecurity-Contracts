@@ -1,8 +1,8 @@
 # Part-Time Cybersecurity Contracts by Specialty
 
-Updated December 31, 2026. [Back to README](README.md).
+Updated January 1, 2027. [Back to README](README.md).
 
-## AppSec & code audit (5)
+## AppSec & code audit (6)
 
 | Role | Program | Time commitment | Stated pay | Eligibility | Screen & retakes |
 | --- | --- | --- | --- | --- | --- |
@@ -11,12 +11,13 @@ Updated December 31, 2026. [Back to README](README.md).
 | [Senior Cybersecurity Expert (US)](https://cyberjobs.cc/jobs/senior-cybersecurity-expert-us-202f7bba02be?src=github-part-time-contracts) | Applied Work | 15-40 hrs/week, flexible | Rate confirmed before start (not stated i… | Remote (United States) | One application covers matching pods |
 | [Cybersecurity Expert (Junior to Mid-Level, US)](https://cyberjobs.cc/jobs/cybersecurity-expert-junior-to-mid-level-us-8a3ff2540c4c?src=github-part-time-contracts) | Applied Work | 15-40 hrs/week, flexible | Rate confirmed before start (not stated i… | Remote (United States) | One application covers matching pods |
 | [Software Security Engineer](https://cyberjobs.cc/jobs/software-security-engineer-aa55bd103c50?src=github-part-time-contracts) | Applied Work | 10-30 hrs/week, flexible | Rate confirmed before start (not stated i… | Remote (worldwide) | One application covers matching pods |
+| [AI Product Tester (Consumer Safety & Security)](https://cyberjobs.cc/jobs/ai-product-tester-consumer-safety-security-9ba4befcc08f?src=github-part-time-contracts) | micro1 | Min 10 hrs/week, flexible | $21-$35/hr | Remote (United States) | Certified skills carry forward across roles |
 
 ## Offensive, CVE & pentest (11)
 
 | Role | Program | Time commitment | Stated pay | Eligibility | Screen & retakes |
 | --- | --- | --- | --- | --- | --- |
-| [Cybersecurity Challenge Expert (TryHackMe)](https://cyberjobs.cc/jobs/cybersecurity-challenge-expert-tryhackme-609daee55a5a?src=github-part-time-contracts) | micro1 | Min 15 hrs/week, flexible | $60-$120/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
+| [Cybersecurity Challenge Expert (TryHackMe)](https://cyberjobs.cc/jobs/cybersecurity-challenge-expert-tryhackme-609daee55a5a?src=github-part-time-contracts) | micro1 | Min 15 hrs/week, flexible | $60-$120/hr equivalent, paid per accepted… | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Cryptanalysis Expert](https://cyberjobs.cc/jobs/cryptanalysis-expert-3e7a264b656a?src=github-part-time-contracts) | micro1 | Min 15 hrs/week, flexible | $60–$120/hour equivalent, paid per accept… | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Application Security Engineer / Penetration Tester](https://cyberjobs.cc/jobs/application-security-engineer-penetration-tester-58d44bfaeb47?src=github-part-time-contracts) | AfterQuery | Per task, flexible own schedule | $180 per approved task | Remote | 1 attempt per pool, no retake |
 | [Vulnerability Researcher / CTF Player](https://cyberjobs.cc/jobs/vulnerability-researcher-ctf-player-b26ae0c38906?src=github-part-time-contracts) | AfterQuery | Per task, flexible own schedule | $180 per approved task | Remote | 1 attempt per pool, no retake |
@@ -39,7 +40,7 @@ Updated December 31, 2026. [Back to README](README.md).
 | [Principal Cybersecurity Expert (US)](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-us-ee497ebf225f?src=github-part-time-contracts) | Applied Work | 15-40 hrs/week, flexible | Rate confirmed before start (not stated i… | Remote (United States) | One application covers matching pods |
 | [Network Engineer Expert](https://cyberjobs.cc/jobs/network-engineer-expert-a51f17298886?src=github-part-time-contracts) | AfterQuery | Min 10 hrs/week, async | $80-$120/hr | Remote | 1 attempt per pool, no retake |
 
-## SecOps & detection (6)
+## SecOps & detection (7)
 
 | Role | Program | Time commitment | Stated pay | Eligibility | Screen & retakes |
 | --- | --- | --- | --- | --- | --- |
@@ -47,6 +48,7 @@ Updated December 31, 2026. [Back to README](README.md).
 | [Application Security Engineer / Penetration Tester](https://cyberjobs.cc/jobs/application-security-engineer-penetration-tester-58d44bfaeb47?src=github-part-time-contracts) | AfterQuery | Per task, flexible own schedule | $180 per approved task | Remote | 1 attempt per pool, no retake |
 | [Security Onion Specialist](https://cyberjobs.cc/jobs/security-onion-specialist-82baea46333d?src=github-part-time-contracts) | IXO | Hours agreed before start (no fixed minimum) | $95 - $184/hr | Remote | Reviewed per specialty track |
 | [Senior Cybersecurity Expert (US)](https://cyberjobs.cc/jobs/senior-cybersecurity-expert-us-202f7bba02be?src=github-part-time-contracts) | Applied Work | 15-40 hrs/week, flexible | Rate confirmed before start (not stated i… | Remote (United States) | One application covers matching pods |
+| [Federal IT Specialist (Security & Systems)](https://cyberjobs.cc/jobs/federal-it-specialist-security-systems-7197a9807d2c?src=github-part-time-contracts) | micro1 | 12-15 hrs/week, flexible | $70-$90/hr | Remote (United States) | Certified skills carry forward across roles |
 | [Security Researcher (Research Coding Tasks)](https://cyberjobs.cc/jobs/security-researcher-research-coding-tasks-5a997d8ccbbe?src=github-part-time-contracts) | AfterQuery | Async / flexible, no fixed weekly minimum | $50/hr | Remote | 1 attempt per pool, no retake |
 | [Information Security Analyst Expert](https://cyberjobs.cc/jobs/information-security-analyst-expert-da5b8dbbdbca?src=github-part-time-contracts) | AfterQuery | Min 10 hrs/week, async | $90-$135/hr | Remote | 1 attempt per pool, no retake |
 
@@ -56,13 +58,14 @@ Updated December 31, 2026. [Back to README](README.md).
 | --- | --- | --- | --- | --- | --- |
 | [Security Engineer - Cryptanalysis / Reverse Engineering](https://cyberjobs.cc/jobs/security-engineer-cryptanalysis-reverse-engineering-f52dacfa8ed3?src=github-part-time-contracts) | AfterQuery | Async / flexible, no fixed weekly minimum | $100-$170/hr | Remote | 1 attempt per pool, no retake |
 | [Cryptanalysis Expert](https://cyberjobs.cc/jobs/cryptanalysis-expert-3e7a264b656a?src=github-part-time-contracts) | micro1 | Min 15 hrs/week, flexible | $60–$120/hour equivalent, paid per accept… | Remote (excludes 21 countries) | Certified skills carry forward across roles |
-| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-a262fa36ba04?src=github-part-time-contracts) | micro1 | Min 15 hrs/week, flexible | $60-$120/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
+| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-a262fa36ba04?src=github-part-time-contracts) | micro1 | Min 15 hrs/week, flexible | $60-$120/hr equivalent, paid per accepted… | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Applied Cryptography Researcher (Research Coding Tasks)](https://cyberjobs.cc/jobs/applied-cryptography-researcher-research-coding-tasks-1dea5dc80f52?src=github-part-time-contracts) | AfterQuery | Async / flexible, no fixed weekly minimum | $50/hr | Remote | 1 attempt per pool, no retake |
 
-## AI red-teaming & safety (24)
+## AI red-teaming & safety (25)
 
 | Role | Program | Time commitment | Stated pay | Eligibility | Screen & retakes |
 | --- | --- | --- | --- | --- | --- |
+| [AI Safety & Evaluation Specialist](https://cyberjobs.cc/jobs/ai-safety-evaluation-specialist-ea512334146e?src=github-part-time-contracts) | micro1 | Async / flexible, no fixed weekly minimum | $30-$50/hr | Remote (United States) | Certified skills carry forward across roles |
 | [Security Engineer - Cryptanalysis / Reverse Engineering](https://cyberjobs.cc/jobs/security-engineer-cryptanalysis-reverse-engineering-f52dacfa8ed3?src=github-part-time-contracts) | AfterQuery | Async / flexible, no fixed weekly minimum | $100-$170/hr | Remote | 1 attempt per pool, no retake |
 | [Cloud Engineer Expert](https://cyberjobs.cc/jobs/cloud-engineer-expert-31ce281482bb?src=github-part-time-contracts) | AfterQuery | Min 10 hrs/week, async | $85-$165/hr | Remote | 1 attempt per pool, no retake |
 | [Backend Engineer, Security Ownership](https://cyberjobs.cc/jobs/backend-engineer-security-ownership-303aa6f2c98d?src=github-part-time-contracts) | AfterQuery | Per task, flexible own schedule | $180 per approved task | Remote | 1 attempt per pool, no retake |
@@ -88,12 +91,14 @@ Updated December 31, 2026. [Back to README](README.md).
 | [Nuclear Science & Engineering Expert (AI Safety)](https://cyberjobs.cc/jobs/nuclear-science-engineering-expert-ai-safety-0f4e4302dbae?src=github-part-time-contracts) | AfterQuery | Per task, flexible own schedule | $85 per approved task | Remote (United States, Australia, Canada,… | 1 attempt per pool, no retake |
 | [Explosives & Energetic Materials Engineer (AI Safety)](https://cyberjobs.cc/jobs/explosives-energetic-materials-engineer-ai-safety-4e3d3fdd44eb?src=github-part-time-contracts) | AfterQuery | Per task, flexible own schedule | $85 per approved task | Remote (United States, Australia, Canada,… | 1 attempt per pool, no retake |
 
-## IT audit, GRC & fraud (21)
+## IT audit, GRC & fraud (24)
 
 | Role | Program | Time commitment | Stated pay | Eligibility | Screen & retakes |
 | --- | --- | --- | --- | --- | --- |
 | [Software Security Engineer](https://cyberjobs.cc/jobs/software-security-engineer-aa55bd103c50?src=github-part-time-contracts) | Applied Work | 10-30 hrs/week, flexible | Rate confirmed before start (not stated i… | Remote (worldwide) | One application covers matching pods |
 | [Principal Cybersecurity Expert (US)](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-us-ee497ebf225f?src=github-part-time-contracts) | Applied Work | 15-40 hrs/week, flexible | Rate confirmed before start (not stated i… | Remote (United States) | One application covers matching pods |
+| [Federal IT Specialist (Security & Systems)](https://cyberjobs.cc/jobs/federal-it-specialist-security-systems-7197a9807d2c?src=github-part-time-contracts) | micro1 | 12-15 hrs/week, flexible | $70-$90/hr | Remote (United States) | Certified skills carry forward across roles |
+| [Data Privacy Specialist](https://cyberjobs.cc/jobs/data-privacy-specialist-3ad6214e4d39?src=github-part-time-contracts) | micro1 | Async / flexible, no fixed weekly minimum | $30-$60/hr | Remote (United States) | Certified skills carry forward across roles |
 | [Compliance Experts: AI Training Tasks](https://cyberjobs.cc/jobs/compliance-experts-ai-training-tasks-0b5c05812301?src=github-part-time-contracts) | Terac | Min 20 hrs/week, flexible | $100/hr | Remote (worldwide) | One screening per study or project |
 | [Network Engineers: Usability Test on Technical Documentation](https://cyberjobs.cc/jobs/network-engineers-usability-test-on-technical-documentation-1fdae425c5f5?src=github-part-time-contracts) | Terac | One-off 25-30 min session | Rate confirmed before start (not stated i… | Remote (worldwide) | One screening per study or project |
 | [Finance Expert - Regulatory Compliance](https://cyberjobs.cc/jobs/finance-expert-regulatory-compliance-8b8ab9683b3c?src=github-part-time-contracts) | Applied Work | 10-30 hrs/week, flexible | Rate confirmed before start (not stated i… | Remote (worldwide) | One application covers matching pods |
@@ -103,6 +108,7 @@ Updated December 31, 2026. [Back to README](README.md).
 | [Fraud Investigator Expert](https://cyberjobs.cc/jobs/fraud-investigator-expert-3f6e06c87ed8?src=github-part-time-contracts) | AfterQuery | Min 10 hrs/week, async | $70-$85/hr | Remote | 1 attempt per pool, no retake |
 | [Network Engineer Expert](https://cyberjobs.cc/jobs/network-engineer-expert-a51f17298886?src=github-part-time-contracts) | AfterQuery | Min 10 hrs/week, async | $80-$120/hr | Remote | 1 attempt per pool, no retake |
 | [Compliance Officer Expert](https://cyberjobs.cc/jobs/compliance-officer-expert-e9967d9fd383?src=github-part-time-contracts) | AfterQuery | Contract, weekly hours not stated in posting | $75/hr | Remote | 1 attempt per pool, no retake |
+| [Federal Government Auditor](https://cyberjobs.cc/jobs/federal-government-auditor-6585689a15e2?src=github-part-time-contracts) | micro1 | 12-15 hrs/week, flexible | $65-$75/hr | Remote (United States) | Certified skills carry forward across roles |
 | [Audit and Controls Reviewer](https://cyberjobs.cc/jobs/audit-and-controls-reviewer-8f4ab0fbc095?src=github-part-time-contracts) | micro1 | Min 20 hrs/week, flexible (daytime replies) | $30-$90/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Public Compliance Officer](https://cyberjobs.cc/jobs/public-compliance-officer-6da2014ce9c6?src=github-part-time-contracts) | Turing | Contract, weekly hours not stated in posting | Rate confirmed before start (not stated i… | Remote (United States) | Vetting profile carries across matching pro… |
 | [IT System Manager](https://cyberjobs.cc/jobs/it-system-manager-7ded416c3420?src=github-part-time-contracts) | Turing | Contract, weekly hours not stated in posting | Rate confirmed before start (not stated i… | Remote (United States) | Vetting profile carries across matching pro… |
@@ -114,11 +120,12 @@ Updated December 31, 2026. [Back to README](README.md).
 | [Chemical Safety Expert for AI Model Safety Audit](https://cyberjobs.cc/jobs/chemical-safety-expert-for-ai-model-safety-audit-ce377a141358?src=github-part-time-contracts) | SuperAnnotate | Contract, weekly hours not stated in posting | up to $70/hr | Spain (Remote) | Single recorded attempt, no outside notes |
 | [Nuclear & Radiological Safety Expert for AI Model Audit](https://cyberjobs.cc/jobs/nuclear-radiological-safety-expert-for-ai-model-audit-e9367414ed48?src=github-part-time-contracts) | SuperAnnotate | Contract, weekly hours not stated in posting | up to $70/hr | Canada (Remote) | Single recorded attempt, no outside notes |
 
-## Defense & intelligence (60)
+## Defense & intelligence (63)
 
 | Role | Program | Time commitment | Stated pay | Eligibility | Screen & retakes |
 | --- | --- | --- | --- | --- | --- |
 | [Senior AI Security Engineer, LLM Vulnerability](https://cyberjobs.cc/jobs/senior-ai-security-engineer-llm-vulnerability-a4d198bf0a19?src=github-part-time-contracts) | Applied Work | 15-30 hrs/week, flexible | Rate confirmed before start (not stated i… | Remote (worldwide) | One application covers matching pods |
+| [Military Operations Expert – Ukraine Related Matters](https://cyberjobs.cc/jobs/military-operations-expert-ukraine-related-matters-77dc457943b6?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Operations Expert](https://cyberjobs.cc/jobs/military-operations-expert-dcebd0193009?src=github-part-time-contracts) | micro1 | Async / flexible, no fixed weekly minimum | $90-$170/hr | Remote (United States) | Certified skills carry forward across roles |
 | [Nuclear & Radiological Safety Expert for AI Model Audit](https://cyberjobs.cc/jobs/nuclear-radiological-safety-expert-for-ai-model-audit-0e277b5372e7?src=github-part-time-contracts) | SuperAnnotate | Contract, weekly hours not stated in posting | up to $60/hr | New Zealand (Remote) | Single recorded attempt, no outside notes |
 | [Nuclear & Radiological Safety Expert for AI Model Audit](https://cyberjobs.cc/jobs/nuclear-radiological-safety-expert-for-ai-model-audit-0eeee8e403f0?src=github-part-time-contracts) | SuperAnnotate | Contract, weekly hours not stated in posting | up to $90/hr | Remote (United States) | Single recorded attempt, no outside notes |
@@ -151,6 +158,7 @@ Updated December 31, 2026. [Back to README](README.md).
 | [Defense Analyst](https://cyberjobs.cc/jobs/defense-analyst-4548121289c0?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Operations Expert – EU Related Matters](https://cyberjobs.cc/jobs/military-operations-expert-eu-related-matters-46f7abe06ad2?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [군사정보 및 국가안보 정보 전문가 – 대한민국 \| Military & National Security Expert – Kor…](https://cyberjobs.cc/jobs/military-national-security-expert-korean-speaker-5086cec14b68?src=github-part-time-contracts) | micro1 | Async / flexible, no fixed weekly minimum | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
+| [Senior Intelligence Analyst – National Security](https://cyberjobs.cc/jobs/senior-intelligence-analyst-national-security-5d823eb356d1?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Intelligence Expert - Portuguese Speaking](https://cyberjobs.cc/jobs/military-intelligence-expert-portuguese-speaking-620c9d5f2760?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Intelligence Expert - Romanian Speaking](https://cyberjobs.cc/jobs/military-intelligence-expert-romanian-speaking-663d896917a8?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Operations Expert – French Speaking](https://cyberjobs.cc/jobs/military-operations-expert-french-speaking-68e1895595ff?src=github-part-time-contracts) | micro1 | Async / flexible, no fixed weekly minimum | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
@@ -159,9 +167,10 @@ Updated December 31, 2026. [Back to README](README.md).
 | [Military Intelligence Expert – Korea Related Experience](https://cyberjobs.cc/jobs/military-intelligence-expert-korea-related-experience-7296613f40b9?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Intelligence Expert – French Speaking](https://cyberjobs.cc/jobs/military-intelligence-expert-french-speaking-7b1457907109?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Intelligence Expert - German Speaking](https://cyberjobs.cc/jobs/military-intelligence-expert-german-speaking-7b9697b3c743?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
+| [Special Operations SME](https://cyberjobs.cc/jobs/special-operations-sme-7cc00832a1d1?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Intelligence Expert - Japanese Speaking](https://cyberjobs.cc/jobs/military-intelligence-expert-japanese-speaking-83d355daba0f?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
+| [Military Aviation SME](https://cyberjobs.cc/jobs/military-aviation-sme-86a44c6bb912?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Operations Expert – German Speaking](https://cyberjobs.cc/jobs/military-operations-expert-german-speaking-8ba8ce6d469b?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
-| [Military Intelligence Expert – Ukranian Speaking](https://cyberjobs.cc/jobs/military-intelligence-expert-ukranian-speaking-9140d7d6bb94?src=github-part-time-contracts) | micro1 | Async / flexible, no fixed weekly minimum | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Intelligence Expert - Russian Speaking](https://cyberjobs.cc/jobs/military-intelligence-expert-russian-speaking-9710743cd364?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Operations Expert – Mandarin Chinese Speaking](https://cyberjobs.cc/jobs/military-operations-expert-mandarin-chinese-speaking-9d0c06b604ab?src=github-part-time-contracts) | micro1 | Async / flexible, no fixed weekly minimum | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Imagery Analyst (Drone & Maritime)](https://cyberjobs.cc/jobs/imagery-analyst-drone-maritime-9e57c26d0daf?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $35-$85/hr | Remote (United States) | Certified skills carry forward across roles |
@@ -169,14 +178,14 @@ Updated December 31, 2026. [Back to README](README.md).
 | [Legal Expert (Military Law)](https://cyberjobs.cc/jobs/legal-expert-military-law-a5a3101a4ed7?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$180/hr | Remote | Certified skills carry forward across roles |
 | [Military Intelligence Expert – Spanish Speaking](https://cyberjobs.cc/jobs/military-intelligence-expert-spanish-speaking-ad949a98021a?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Operations Expert - Portuguese Speaking](https://cyberjobs.cc/jobs/military-operations-expert-portuguese-speaking-b1dd1d4df5f3?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
-| [Military Operations Expert – UK Related Matters](https://cyberjobs.cc/jobs/military-operations-expert-uk-related-matters-b96f8e2f772e?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [군사작전 전문가 – 대한민국 \| Military Operations Expert – Korean speaker](https://cyberjobs.cc/jobs/military-operations-expert-korean-speaker-c183185546d7?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
-| [Military Operations Expert – Ukrainian Speaking](https://cyberjobs.cc/jobs/military-operations-expert-ukrainian-speaking-c4bf5009fab8?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Military Intelligence Expert](https://cyberjobs.cc/jobs/military-intelligence-expert-d114b47e3642?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Sensors, Electronics, and Communications SME](https://cyberjobs.cc/jobs/sensors-electronics-and-communications-sme-e0043611f624?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$250/hr | Remote (United States) | Certified skills carry forward across roles |
 | [Military Intelligence Expert – Korean Speaking](https://cyberjobs.cc/jobs/military-intelligence-expert-korean-speaking-eeeebaf39c5d?src=github-part-time-contracts) | micro1 | Async / flexible, no fixed weekly minimum | $80-$170/hr | Remote (United States) | Certified skills carry forward across roles |
+| [Military Operations & IHL Expert](https://cyberjobs.cc/jobs/military-operations-ihl-expert-efa897ffc75f?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $50-$90/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
 | [Munitions and Ordnance SME](https://cyberjobs.cc/jobs/munitions-and-ordnance-sme-f60b77b1b88f?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $80-$250/hr | Remote (United States) | Certified skills carry forward across roles |
 | [Senior Intelligence Analyst - East Asia & Eastern Europe](https://cyberjobs.cc/jobs/senior-intelligence-analyst-east-asia-eastern-europe-f7f970d01cf6?src=github-part-time-contracts) | micro1 | Contract, weekly hours not stated in posting | $50-$120/hr | Remote | Certified skills carry forward across roles |
 | [Military Operations Expert – Russian Speaking](https://cyberjobs.cc/jobs/military-operations-expert-russian-speaking-fe3007188109?src=github-part-time-contracts) | micro1 | Async / flexible, no fixed weekly minimum | $90-$170/hr | Remote (excludes 21 countries) | Certified skills carry forward across roles |
+| [Federal Special Agent](https://cyberjobs.cc/jobs/federal-special-agent-fe812b73fb09?src=github-part-time-contracts) | micro1 | 12-15 hrs/week, flexible | $70-$100/hr | Remote (United States) | Certified skills carry forward across roles |
 
 Missing a job, or found one that has closed? [Tell us](https://cyberjobs.cc/contact?src=github-part-time-contracts).
